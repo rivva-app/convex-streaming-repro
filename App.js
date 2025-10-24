@@ -1,20 +1,16 @@
 import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+import { ConvexProvider, ConvexReactClient } from 'convex/react';
+import ChatScreen from './ChatScreen';
+
+// Initialize Convex client
+// Replace with your actual Convex deployment URL
+const convex = new ConvexReactClient(process.env.EXPO_PUBLIC_CONVEX_URL || 'https://your-deployment.convex.cloud');
 
 export default function App() {
   return (
-    <View style={styles.container}>
-      <Text>Open up App.js to start working on your app!</Text>
+    <ConvexProvider client={convex}>
+      <ChatScreen />
       <StatusBar style="auto" />
-    </View>
+    </ConvexProvider>
   );
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-});
