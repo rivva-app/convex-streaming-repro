@@ -38,18 +38,12 @@ export default function ChatScreen() {
   useEffect(() => {
     if (results) {
       console.log('=== CONVEX STREAMING DEBUG ===');
-      console.log('Status:', status);
+      console.log('Status (stringified):', JSON.stringify(status, null, 2));
       console.log('Message count:', results.length);
 
-      // Log individual messages
+      // Dump each message as stringified JSON
       results.forEach((msg, idx) => {
-        console.log(`Message ${idx}:`, {
-          key: msg.key,
-          role: msg.role,
-          text: msg.text?.substring(0, 50),
-          status: msg.status,
-          streaming: msg.streaming,
-        });
+        console.log(`Message ${idx} (stringified):`, JSON.stringify(msg, null, 2));
       });
       console.log('==============================');
     }
@@ -91,11 +85,11 @@ export default function ChatScreen() {
             ]}
           >
             <Text style={styles.roleLabel}>
-              {message.role} {message.streaming ? '(streaming)' : ''}
+              {message.role}
             </Text>
             <Text style={styles.messageText}>{message.text}</Text>
             <Text style={styles.statusText}>
-              Status: {message.status || 'unknown'}
+              Status: {message.status || 'unknown'} {message.status === 'streaming' ? '(REAL STREAMING!)' : ''}
             </Text>
           </View>
         ))}

@@ -1,0 +1,2086 @@
+I made this repository so I can reproduce an error that I was having in my mobile app. This error is simply that I can't get the chat response to stream, I just get the whole message dumped on me when the streaming or when the AI is done responding. But that's not the behavior with the one I'm producing.
+
+I would like you to look at this reproducing or the reproduced version. I will provide the folder for the actual mobile app, as well as the folder to the backend. I also want to provide the logs from the reproduced version and the logs from the original version so we can compare all of this and see if you can figure out where exactly I messed up, or what exactly is different from what this project should be. 
+
+
+main mobile app ~/dev/rivva/rivva-mobile 
+
+backend ~/dev/rivva/rivva
+
+Main mobile log after I send a message › Metro waiting on
+exp+rivva://expo-development-client/?url=http%3A%2F%2F192.168.1.149%3A8081
+› Scan the QR code above to open the project in a development build. Learn more:
+https://expo.fyi/start
+
+› Web is waiting on http://localhost:8081
+
+› Using development build
+› Press s │ switch to Expo Go
+
+› Press a │ open Android
+› Press i │ open iOS simulator
+› Press w │ open web
+
+› Press j │ open debugger
+› Press r │ reload app
+› Press m │ toggle menu
+› shift+m │ more tools
+› Press o │ open project code in your editor
+
+› Press ? │ show all commands
+
+ LOG  === STREAMING DEBUG ===
+ LOG  Full result keys: ["results", "status", "isLoading", "loadMore"]
+ LOG  Status: Exhausted
+ LOG  Stream enabled in config: true
+ LOG  Message count: 0
+ LOG  NO STREAMS in response
+ LOG  =======================
+ LOG  === Nia.tsx Messages ===
+ LOG  Total messages: 0
+ LOG  Messages status: Exhausted
+ LOG  =======================
+ LOG  === STREAMING DEBUG ===
+ LOG  Full result keys: ["results", "status", "isLoading", "loadMore"]
+ LOG  Status: Exhausted
+ LOG  Stream enabled in config: true
+ LOG  Message count: 2
+ LOG  NO STREAMS in response
+ LOG  Last message status: pending
+ LOG  Last message has text: false
+ LOG  Last message text length: 0
+ LOG  Last message keys: ["_creationTime", "id", "key", "order", "parts", "role", "status", "stepOrder", "text"]
+ LOG  =======================
+ LOG  === Nia.tsx Messages ===
+ LOG  Total messages: 2
+ LOG  Messages status: Exhausted
+ LOG  =======================
+ LOG  === STREAMING DEBUG ===
+ LOG  Full result keys: ["results", "status", "isLoading", "loadMore"]
+ LOG  Status: Exhausted
+ LOG  Stream enabled in config: true
+ LOG  Message count: 2
+ LOG  NO STREAMS in response
+ LOG  Last message status: pending
+ LOG  Last message has text: false
+ LOG  Last message text length: 0
+ LOG  Last message keys: ["_creationTime", "id", "key", "order", "parts", "role", "status", "stepOrder", "text"]
+ LOG  =======================
+ LOG  === Nia.tsx Messages ===
+ LOG  Total messages: 2
+ LOG  Messages status: Exhausted
+ LOG  =======================
+ LOG  === STREAMING DEBUG ===
+ LOG  Full result keys: ["results", "status", "isLoading", "loadMore"]
+ LOG  Status: Exhausted
+ LOG  Stream enabled in config: true
+ LOG  Message count: 2
+ LOG  NO STREAMS in response
+ LOG  Last message status: pending
+ LOG  Last message has text: false
+ LOG  Last message text length: 0
+ LOG  Last message keys: ["_creationTime", "id", "key", "order", "parts", "role", "status", "stepOrder", "text"]
+ LOG  =======================
+ LOG  === Nia.tsx Messages ===
+ LOG  Total messages: 2
+ LOG  Messages status: Exhausted
+ LOG  =======================
+ LOG  === STREAMING DEBUG ===
+ LOG  Full result keys: ["results", "status", "isLoading", "loadMore"]
+ LOG  Status: Exhausted
+ LOG  Stream enabled in config: true
+ LOG  Message count: 2
+ LOG  NO STREAMS in response
+ LOG  Last message status: pending
+ LOG  Last message has text: false
+ LOG  Last message text length: 0
+ LOG  Last message keys: ["_creationTime", "id", "key", "order", "parts", "role", "status", "stepOrder", "text"]
+ LOG  =======================
+ LOG  === Nia.tsx Messages ===
+ LOG  Total messages: 2
+ LOG  Messages status: Exhausted
+ LOG  =======================
+ LOG  === STREAMING DEBUG ===
+ LOG  Full result keys: ["results", "status", "isLoading", "loadMore"]
+ LOG  Status: Exhausted
+ LOG  Stream enabled in config: true
+ LOG  Message count: 2
+ LOG  NO STREAMS in response
+ LOG  Last message status: pending
+ LOG  Last message has text: false
+ LOG  Last message text length: 0
+ LOG  Last message keys: ["_creationTime", "id", "key", "order", "parts", "role", "status", "stepOrder", "text"]
+ LOG  =======================
+ LOG  === Nia.tsx Messages ===
+ LOG  Total messages: 2
+ LOG  Messages status: Exhausted
+ LOG  =======================
+ LOG  === STREAMING DEBUG ===
+ LOG  Full result keys: ["results", "status", "isLoading", "loadMore"]
+ LOG  Status: Exhausted
+ LOG  Stream enabled in config: true
+ LOG  Message count: 2
+ LOG  NO STREAMS in response
+ LOG  Last message status: pending
+ LOG  Last message has text: false
+ LOG  Last message text length: 0
+ LOG  Last message keys: ["_creationTime", "id", "key", "order", "parts", "role", "status", "stepOrder", "text"]
+ LOG  =======================
+ LOG  === Nia.tsx Messages ===
+ LOG  Total messages: 2
+ LOG  Messages status: Exhausted
+ LOG  =======================
+ LOG  === STREAMING DEBUG ===
+ LOG  Full result keys: ["results", "status", "isLoading", "loadMore"]
+ LOG  Status: Exhausted
+ LOG  Stream enabled in config: true
+ LOG  Message count: 2
+ LOG  NO STREAMS in response
+ LOG  Last message status: pending
+ LOG  Last message has text: false
+ LOG  Last message text length: 0
+ LOG  Last message keys: ["_creationTime", "id", "key", "order", "parts", "role", "status", "stepOrder", "text"]
+ LOG  =======================
+ LOG  === Nia.tsx Messages ===
+ LOG  Total messages: 2
+ LOG  Messages status: Exhausted
+ LOG  =======================
+ LOG  === STREAMING DEBUG ===
+ LOG  Full result keys: ["results", "status", "isLoading", "loadMore"]
+ LOG  Status: Exhausted
+ LOG  Stream enabled in config: true
+ LOG  Message count: 2
+ LOG  NO STREAMS in response
+ LOG  Last message status: pending
+ LOG  Last message has text: false
+ LOG  Last message text length: 0
+ LOG  Last message keys: ["_creationTime", "id", "key", "order", "parts", "role", "status", "stepOrder", "text"]
+ LOG  =======================
+ LOG  === Nia.tsx Messages ===
+ LOG  Total messages: 2
+ LOG  Messages status: Exhausted
+ LOG  =======================
+ LOG  === STREAMING DEBUG ===
+ LOG  Full result keys: ["results", "status", "isLoading", "loadMore"]
+ LOG  Status: Exhausted
+ LOG  Stream enabled in config: true
+ LOG  Message count: 2
+ LOG  NO STREAMS in response
+ LOG  Last message status: pending
+ LOG  Last message has text: false
+ LOG  Last message text length: 0
+ LOG  Last message keys: ["_creationTime", "id", "key", "order", "parts", "role", "status", "stepOrder", "text"]
+ LOG  =======================
+ LOG  === Nia.tsx Messages ===
+ LOG  Total messages: 2
+ LOG  Messages status: Exhausted
+ LOG  =======================
+ LOG  === STREAMING DEBUG ===
+ LOG  Full result keys: ["results", "status", "isLoading", "loadMore"]
+ LOG  Status: Exhausted
+ LOG  Stream enabled in config: true
+ LOG  Message count: 2
+ LOG  NO STREAMS in response
+ LOG  Last message status: pending
+ LOG  Last message has text: false
+ LOG  Last message text length: 0
+ LOG  Last message keys: ["_creationTime", "id", "key", "order", "parts", "role", "status", "stepOrder", "text"]
+ LOG  =======================
+ LOG  === Nia.tsx Messages ===
+ LOG  Total messages: 2
+ LOG  Messages status: Exhausted
+ LOG  =======================
+ WARN  Possible Unhandled Promise Rejection (id: 0):
+TypeError: First parameter has member 'readable' that is not a ReadableStream.
+ LOG  === STREAMING DEBUG ===
+ LOG  Full result keys: ["results", "status", "isLoading", "loadMore"]
+ LOG  Status: Exhausted
+ LOG  Stream enabled in config: true
+ LOG  Message count: 2
+ LOG  NO STREAMS in response
+ LOG  Last message status: pending
+ LOG  Last message has text: false
+ LOG  Last message text length: 0
+ LOG  Last message keys: ["_creationTime", "id", "key", "order", "parts", "role", "status", "stepOrder", "text"]
+ LOG  =======================
+ LOG  === Nia.tsx Messages ===
+ LOG  Total messages: 2
+ LOG  Messages status: Exhausted
+ LOG  =======================
+ LOG  === STREAMING DEBUG ===
+ LOG  Full result keys: ["results", "status", "isLoading", "loadMore"]
+ LOG  Status: Exhausted
+ LOG  Stream enabled in config: true
+ LOG  Message count: 2
+ LOG  NO STREAMS in response
+ LOG  Last message status: pending
+ LOG  Last message has text: false
+ LOG  Last message text length: 0
+ LOG  Last message keys: ["_creationTime", "id", "key", "order", "parts", "role", "status", "stepOrder", "text"]
+ LOG  =======================
+ LOG  === Nia.tsx Messages ===
+ LOG  Total messages: 2
+ LOG  Messages status: Exhausted
+ LOG  =======================
+ LOG  === STREAMING DEBUG ===
+ LOG  Full result keys: ["results", "status", "isLoading", "loadMore"]
+ LOG  Status: Exhausted
+ LOG  Stream enabled in config: true
+ LOG  Message count: 2
+ LOG  NO STREAMS in response
+ LOG  Last message status: pending
+ LOG  Last message has text: false
+ LOG  Last message text length: 0
+ LOG  Last message keys: ["_creationTime", "id", "key", "order", "parts", "role", "status", "stepOrder", "text"]
+ LOG  =======================
+ LOG  === Nia.tsx Messages ===
+ LOG  Total messages: 2
+ LOG  Messages status: Exhausted
+ LOG  =======================
+ LOG  === STREAMING DEBUG ===
+ LOG  Full result keys: ["results", "status", "isLoading", "loadMore"]
+ LOG  Status: Exhausted
+ LOG  Stream enabled in config: true
+ LOG  Message count: 2
+ LOG  NO STREAMS in response
+ LOG  Last message status: pending
+ LOG  Last message has text: false
+ LOG  Last message text length: 0
+ LOG  Last message keys: ["_creationTime", "id", "key", "order", "parts", "role", "status", "stepOrder", "text"]
+ LOG  =======================
+ LOG  === Nia.tsx Messages ===
+ LOG  Total messages: 2
+ LOG  Messages status: Exhausted
+ LOG  =======================
+ LOG  === STREAMING DEBUG ===
+ LOG  Full result keys: ["results", "status", "isLoading", "loadMore"]
+ LOG  Status: Exhausted
+ LOG  Stream enabled in config: true
+ LOG  Message count: 2
+ LOG  NO STREAMS in response
+ LOG  Last message status: pending
+ LOG  Last message has text: false
+ LOG  Last message text length: 0
+ LOG  Last message keys: ["_creationTime", "id", "key", "order", "parts", "role", "status", "stepOrder", "text"]
+ LOG  =======================
+ LOG  === Nia.tsx Messages ===
+ LOG  Total messages: 2
+ LOG  Messages status: Exhausted
+ LOG  =======================
+ WARN  Possible Unhandled Promise Rejection (id: 1):
+TypeError: First parameter has member 'readable' that is not a ReadableStream.
+ LOG  === STREAMING DEBUG ===
+ LOG  Full result keys: ["results", "status", "isLoading", "loadMore"]
+ LOG  Status: Exhausted
+ LOG  Stream enabled in config: true
+ LOG  Message count: 2
+ LOG  NO STREAMS in response
+ LOG  Last message status: pending
+ LOG  Last message has text: false
+ LOG  Last message text length: 0
+ LOG  Last message keys: ["_creationTime", "id", "key", "order", "parts", "role", "status", "stepOrder", "text"]
+ LOG  =======================
+ LOG  === Nia.tsx Messages ===
+ LOG  Total messages: 2
+ LOG  Messages status: Exhausted
+ LOG  =======================
+ LOG  === STREAMING DEBUG ===
+ LOG  Full result keys: ["results", "status", "isLoading", "loadMore"]
+ LOG  Status: Exhausted
+ LOG  Stream enabled in config: true
+ LOG  Message count: 2
+ LOG  NO STREAMS in response
+ LOG  Last message status: pending
+ LOG  Last message has text: false
+ LOG  Last message text length: 0
+ LOG  Last message keys: ["_creationTime", "id", "key", "order", "parts", "role", "status", "stepOrder", "text"]
+ LOG  =======================
+ LOG  === Nia.tsx Messages ===
+ LOG  Total messages: 2
+ LOG  Messages status: Exhausted
+ LOG  =======================
+ LOG  === STREAMING DEBUG ===
+ LOG  Full result keys: ["results", "status", "isLoading", "loadMore"]
+ LOG  Status: Exhausted
+ LOG  Stream enabled in config: true
+ LOG  Message count: 2
+ LOG  NO STREAMS in response
+ LOG  Last message status: pending
+ LOG  Last message has text: false
+ LOG  Last message text length: 0
+ LOG  Last message keys: ["_creationTime", "id", "key", "order", "parts", "role", "status", "stepOrder", "text"]
+ LOG  =======================
+ LOG  === Nia.tsx Messages ===
+ LOG  Total messages: 2
+ LOG  Messages status: Exhausted
+ LOG  =======================
+ LOG  === STREAMING DEBUG ===
+ LOG  Full result keys: ["results", "status", "isLoading", "loadMore"]
+ LOG  Status: Exhausted
+ LOG  Stream enabled in config: true
+ LOG  Message count: 2
+ LOG  NO STREAMS in response
+ LOG  Last message status: pending
+ LOG  Last message has text: false
+ LOG  Last message text length: 0
+ LOG  Last message keys: ["_creationTime", "id", "key", "order", "parts", "role", "status", "stepOrder", "text"]
+ LOG  =======================
+ LOG  === Nia.tsx Messages ===
+ LOG  Total messages: 2
+ LOG  Messages status: Exhausted
+ LOG  =======================
+ LOG  === STREAMING DEBUG ===
+ LOG  Full result keys: ["results", "status", "isLoading", "loadMore"]
+ LOG  Status: Exhausted
+ LOG  Stream enabled in config: true
+ LOG  Message count: 2
+ LOG  NO STREAMS in response
+ LOG  Last message status: pending
+ LOG  Last message has text: false
+ LOG  Last message text length: 0
+ LOG  Last message keys: ["_creationTime", "id", "key", "order", "parts", "role", "status", "stepOrder", "text"]
+ LOG  =======================
+ LOG  === Nia.tsx Messages ===
+ LOG  Total messages: 2
+ LOG  Messages status: Exhausted
+ LOG  =======================
+ LOG  === STREAMING DEBUG ===
+ LOG  Full result keys: ["results", "status", "isLoading", "loadMore"]
+ LOG  Status: Exhausted
+ LOG  Stream enabled in config: true
+ LOG  Message count: 2
+ LOG  NO STREAMS in response
+ LOG  Last message status: pending
+ LOG  Last message has text: false
+ LOG  Last message text length: 0
+ LOG  Last message keys: ["_creationTime", "id", "key", "order", "parts", "role", "status", "stepOrder", "text"]
+ LOG  =======================
+ LOG  === Nia.tsx Messages ===
+ LOG  Total messages: 2
+ LOG  Messages status: Exhausted
+ LOG  =======================
+ LOG  === STREAMING DEBUG ===
+ LOG  Full result keys: ["results", "status", "isLoading", "loadMore"]
+ LOG  Status: Exhausted
+ LOG  Stream enabled in config: true
+ LOG  Message count: 2
+ LOG  NO STREAMS in response
+ LOG  Last message status: pending
+ LOG  Last message has text: false
+ LOG  Last message text length: 0
+ LOG  Last message keys: ["_creationTime", "id", "key", "order", "parts", "role", "status", "stepOrder", "text"]
+ LOG  =======================
+ LOG  === Nia.tsx Messages ===
+ LOG  Total messages: 2
+ LOG  Messages status: Exhausted
+ LOG  =======================
+ LOG  === STREAMING DEBUG ===
+ LOG  Full result keys: ["results", "status", "isLoading", "loadMore"]
+ LOG  Status: Exhausted
+ LOG  Stream enabled in config: true
+ LOG  Message count: 2
+ LOG  NO STREAMS in response
+ LOG  Last message status: pending
+ LOG  Last message has text: false
+ LOG  Last message text length: 0
+ LOG  Last message keys: ["_creationTime", "id", "key", "order", "parts", "role", "status", "stepOrder", "text"]
+ LOG  =======================
+ LOG  === Nia.tsx Messages ===
+ LOG  Total messages: 2
+ LOG  Messages status: Exhausted
+ LOG  =======================
+ WARN  Possible Unhandled Promise Rejection (id: 2):
+TypeError: First parameter has member 'readable' that is not a ReadableStream.
+ LOG  === STREAMING DEBUG ===
+ LOG  Full result keys: ["results", "status", "isLoading", "loadMore"]
+ LOG  Status: Exhausted
+ LOG  Stream enabled in config: true
+ LOG  Message count: 2
+ LOG  NO STREAMS in response
+ LOG  Last message status: pending
+ LOG  Last message has text: false
+ LOG  Last message text length: 0
+ LOG  Last message keys: ["_creationTime", "id", "key", "order", "parts", "role", "status", "stepOrder", "text"]
+ LOG  =======================
+ LOG  === Nia.tsx Messages ===
+ LOG  Total messages: 2
+ LOG  Messages status: Exhausted
+ LOG  =======================
+ LOG  === STREAMING DEBUG ===
+ LOG  Full result keys: ["results", "status", "isLoading", "loadMore"]
+ LOG  Status: Exhausted
+ LOG  Stream enabled in config: true
+ LOG  Message count: 2
+ LOG  NO STREAMS in response
+ LOG  Last message status: pending
+ LOG  Last message has text: false
+ LOG  Last message text length: 0
+ LOG  Last message keys: ["_creationTime", "id", "key", "order", "parts", "role", "status", "stepOrder", "text"]
+ LOG  =======================
+ LOG  === Nia.tsx Messages ===
+ LOG  Total messages: 2
+ LOG  Messages status: Exhausted
+ LOG  =======================
+ LOG  === STREAMING DEBUG ===
+ LOG  Full result keys: ["results", "status", "isLoading", "loadMore"]
+ LOG  Status: Exhausted
+ LOG  Stream enabled in config: true
+ LOG  Message count: 2
+ LOG  NO STREAMS in response
+ LOG  Last message status: pending
+ LOG  Last message has text: false
+ LOG  Last message text length: 0
+ LOG  Last message keys: ["_creationTime", "id", "key", "order", "parts", "role", "status", "stepOrder", "text"]
+ LOG  =======================
+ LOG  === Nia.tsx Messages ===
+ LOG  Total messages: 2
+ LOG  Messages status: Exhausted
+ LOG  =======================
+ LOG  === STREAMING DEBUG ===
+ LOG  Full result keys: ["results", "status", "isLoading", "loadMore"]
+ LOG  Status: Exhausted
+ LOG  Stream enabled in config: true
+ LOG  Message count: 2
+ LOG  NO STREAMS in response
+ LOG  Last message status: pending
+ LOG  Last message has text: false
+ LOG  Last message text length: 0
+ LOG  Last message keys: ["_creationTime", "id", "key", "order", "parts", "role", "status", "stepOrder", "text"]
+ LOG  =======================
+ LOG  === Nia.tsx Messages ===
+ LOG  Total messages: 2
+ LOG  Messages status: Exhausted
+ LOG  =======================
+ WARN  Possible Unhandled Promise Rejection (id: 3):
+TypeError: First parameter has member 'readable' that is not a ReadableStream.
+ WARN  Possible Unhandled Promise Rejection (id: 4):
+TypeError: First parameter has member 'readable' that is not a ReadableStream.
+ LOG  === STREAMING DEBUG ===
+ LOG  Full result keys: ["results", "status", "isLoading", "loadMore"]
+ LOG  Status: Exhausted
+ LOG  Stream enabled in config: true
+ LOG  Message count: 2
+ LOG  NO STREAMS in response
+ LOG  Last message status: pending
+ LOG  Last message has text: false
+ LOG  Last message text length: 0
+ LOG  Last message keys: ["_creationTime", "id", "key", "order", "parts", "role", "status", "stepOrder", "text"]
+ LOG  =======================
+ LOG  === Nia.tsx Messages ===
+ LOG  Total messages: 2
+ LOG  Messages status: Exhausted
+ LOG  =======================
+ LOG  === STREAMING DEBUG ===
+ LOG  Full result keys: ["results", "status", "isLoading", "loadMore"]
+ LOG  Status: Exhausted
+ LOG  Stream enabled in config: true
+ LOG  Message count: 2
+ LOG  NO STREAMS in response
+ LOG  Last message status: pending
+ LOG  Last message has text: false
+ LOG  Last message text length: 0
+ LOG  Last message keys: ["_creationTime", "id", "key", "order", "parts", "role", "status", "stepOrder", "text"]
+ LOG  =======================
+ LOG  === Nia.tsx Messages ===
+ LOG  Total messages: 2
+ LOG  Messages status: Exhausted
+ LOG  =======================
+ LOG  === STREAMING DEBUG ===
+ LOG  Full result keys: ["results", "status", "isLoading", "loadMore"]
+ LOG  Status: Exhausted
+ LOG  Stream enabled in config: true
+ LOG  Message count: 2
+ LOG  NO STREAMS in response
+ LOG  Last message status: pending
+ LOG  Last message has text: false
+ LOG  Last message text length: 0
+ LOG  Last message keys: ["_creationTime", "id", "key", "order", "parts", "role", "status", "stepOrder", "text"]
+ LOG  =======================
+ LOG  === Nia.tsx Messages ===
+ LOG  Total messages: 2
+ LOG  Messages status: Exhausted
+ LOG  =======================
+ LOG  === STREAMING DEBUG ===
+ LOG  Full result keys: ["results", "status", "isLoading", "loadMore"]
+ LOG  Status: Exhausted
+ LOG  Stream enabled in config: true
+ LOG  Message count: 2
+ LOG  NO STREAMS in response
+ LOG  Last message status: pending
+ LOG  Last message has text: false
+ LOG  Last message text length: 0
+ LOG  Last message keys: ["_creationTime", "id", "key", "order", "parts", "role", "status", "stepOrder", "text"]
+ LOG  =======================
+ LOG  === Nia.tsx Messages ===
+ LOG  Total messages: 2
+ LOG  Messages status: Exhausted
+ LOG  =======================
+ LOG  === STREAMING DEBUG ===
+ LOG  Full result keys: ["results", "status", "isLoading", "loadMore"]
+ LOG  Status: Exhausted
+ LOG  Stream enabled in config: true
+ LOG  Message count: 2
+ LOG  NO STREAMS in response
+ LOG  Last message status: pending
+ LOG  Last message has text: false
+ LOG  Last message text length: 0
+ LOG  Last message keys: ["_creationTime", "id", "key", "order", "parts", "role", "status", "stepOrder", "text"]
+ LOG  =======================
+ LOG  === Nia.tsx Messages ===
+ LOG  Total messages: 2
+ LOG  Messages status: Exhausted
+ LOG  =======================
+ LOG  === STREAMING DEBUG ===
+ LOG  Full result keys: ["results", "status", "isLoading", "loadMore"]
+ LOG  Status: Exhausted
+ LOG  Stream enabled in config: true
+ LOG  Message count: 2
+ LOG  NO STREAMS in response
+ LOG  Last message status: pending
+ LOG  Last message has text: false
+ LOG  Last message text length: 0
+ LOG  Last message keys: ["_creationTime", "id", "key", "order", "parts", "role", "status", "stepOrder", "text"]
+ LOG  =======================
+ LOG  === Nia.tsx Messages ===
+ LOG  Total messages: 2
+ LOG  Messages status: Exhausted
+ LOG  =======================
+ LOG  === STREAMING DEBUG ===
+ LOG  Full result keys: ["results", "status", "isLoading", "loadMore"]
+ LOG  Status: Exhausted
+ LOG  Stream enabled in config: true
+ LOG  Message count: 2
+ LOG  NO STREAMS in response
+ LOG  Last message status: pending
+ LOG  Last message has text: false
+ LOG  Last message text length: 0
+ LOG  Last message keys: ["_creationTime", "id", "key", "order", "parts", "role", "status", "stepOrder", "text"]
+ LOG  =======================
+ LOG  === Nia.tsx Messages ===
+ LOG  Total messages: 2
+ LOG  Messages status: Exhausted
+ LOG  =======================
+ LOG  === STREAMING DEBUG ===
+ LOG  Full result keys: ["results", "status", "isLoading", "loadMore"]
+ LOG  Status: Exhausted
+ LOG  Stream enabled in config: true
+ LOG  Message count: 2
+ LOG  NO STREAMS in response
+ LOG  Last message status: pending
+ LOG  Last message has text: false
+ LOG  Last message text length: 0
+ LOG  Last message keys: ["_creationTime", "id", "key", "order", "parts", "role", "status", "stepOrder", "text"]
+ LOG  =======================
+ LOG  === Nia.tsx Messages ===
+ LOG  Total messages: 2
+ LOG  Messages status: Exhausted
+ LOG  =======================
+ WARN  Possible Unhandled Promise Rejection (id: 5):
+TypeError: First parameter has member 'readable' that is not a ReadableStream.
+ LOG  === STREAMING DEBUG ===
+ LOG  Full result keys: ["results", "status", "isLoading", "loadMore"]
+ LOG  Status: Exhausted
+ LOG  Stream enabled in config: true
+ LOG  Message count: 2
+ LOG  NO STREAMS in response
+ LOG  Last message status: pending
+ LOG  Last message has text: false
+ LOG  Last message text length: 0
+ LOG  Last message keys: ["_creationTime", "id", "key", "order", "parts", "role", "status", "stepOrder", "text"]
+ LOG  =======================
+ LOG  === Nia.tsx Messages ===
+ LOG  Total messages: 2
+ LOG  Messages status: Exhausted
+ LOG  =======================
+ WARN  Possible Unhandled Promise Rejection (id: 6):
+TypeError: First parameter has member 'readable' that is not a ReadableStream.
+ LOG  === STREAMING DEBUG ===
+ LOG  Full result keys: ["results", "status", "isLoading", "loadMore"]
+ LOG  Status: Exhausted
+ LOG  Stream enabled in config: true
+ LOG  Message count: 2
+ LOG  NO STREAMS in response
+ LOG  Last message status: success
+ LOG  Last message has text: true
+ LOG  Last message text length: 435
+ LOG  Last message keys: ["_creationTime", "agentName", "id", "key", "order", "parts", "role", "status", "stepOrder", "text"]
+ LOG  =======================
+ LOG  === Nia.tsx Messages ===
+ LOG  Total messages: 2
+ LOG  Messages status: Exhausted
+ LOG  =======================
+ LOG  === STREAMING DEBUG ===
+ LOG  Full result keys: ["results", "status", "isLoading", "loadMore"]
+ LOG  Status: Exhausted
+ LOG  Stream enabled in config: true
+ LOG  Message count: 2
+ LOG  NO STREAMS in response
+ LOG  Last message status: success
+ LOG  Last message has text: true
+ LOG  Last message text length: 435
+ LOG  Last message keys: ["_creationTime", "agentName", "id", "key", "order", "parts", "role", "status", "stepOrder", "text"]
+ LOG  =======================
+ LOG  === Nia.tsx Messages ===
+ LOG  Total messages: 2
+ LOG  Messages status: Exhausted
+ LOG  =======================
+ LOG  === STREAMING DEBUG ===
+ LOG  Full result keys: ["results", "status", "isLoading", "loadMore"]
+ LOG  Status: Exhausted
+ LOG  Stream enabled in config: true
+ LOG  Message count: 2
+ LOG  NO STREAMS in response
+ LOG  Last message status: success
+ LOG  Last message has text: true
+ LOG  Last message text length: 435
+ LOG  Last message keys: ["_creationTime", "agentName", "id", "key", "order", "parts", "role", "status", "stepOrder", "text"]
+ LOG  =======================
+ LOG  === Nia.tsx Messages ===
+ LOG  Total messages: 2
+ LOG  Messages status: Exhausted
+ LOG  =======================
+ LOG  === STREAMING DEBUG ===
+ LOG  Full result keys: ["results", "status", "isLoading", "loadMore"]
+ LOG  Status: Exhausted
+ LOG  Stream enabled in config: true
+ LOG  Message count: 2
+ LOG  NO STREAMS in response
+ LOG  Last message status: success
+ LOG  Last message has text: true
+ LOG  Last message text length: 435
+ LOG  Last message keys: ["_creationTime", "agentName", "id", "key", "order", "parts", "role", "status", "stepOrder", "text"]
+ LOG  =======================
+ LOG  === Nia.tsx Messages ===
+ LOG  Total messages: 2
+ LOG  Messages status: Exhausted
+ LOG  =======================
+ LOG  === STREAMING DEBUG ===
+ LOG  Full result keys: ["results", "status", "isLoading", "loadMore"]
+ LOG  Status: Exhausted
+ LOG  Stream enabled in config: true
+ LOG  Message count: 2
+ LOG  NO STREAMS in response
+ LOG  Last message status: success
+ LOG  Last message has text: true
+ LOG  Last message text length: 435
+ LOG  Last message keys: ["_creationTime", "agentName", "id", "key", "order", "parts", "role", "status", "stepOrder", "text"]
+ LOG  =======================
+ LOG  === Nia.tsx Messages ===
+ LOG  Total messages: 2
+ LOG  Messages status: Exhausted
+ LOG  =======================
+ LOG  === STREAMING DEBUG ===
+ LOG  Full result keys: ["results", "status", "isLoading", "loadMore"]
+ LOG  Status: Exhausted
+ LOG  Stream enabled in config: true
+ LOG  Message count: 2
+ LOG  NO STREAMS in response
+ LOG  Last message status: success
+ LOG  Last message has text: true
+ LOG  Last message text length: 435
+ LOG  Last message keys: ["_creationTime", "agentName", "id", "key", "order", "parts", "role", "status", "stepOrder", "text"]
+ LOG  =======================
+ LOG  === Nia.tsx Messages ===
+ LOG  Total messages: 2
+ LOG  Messages status: Exhausted
+ LOG  =======================
+
+repro log after I send a message  LOG  === CONVEX STREAMING DEBUG ===
+ LOG  Status (stringified): "Exhausted"
+ LOG  Message count: 0
+ LOG  ==============================
+ LOG  === CONVEX STREAMING DEBUG ===
+ LOG  Status (stringified): "Exhausted"
+ LOG  Message count: 1
+ LOG  Message 0 (stringified): {
+  "_creationTime": 1761434560942.4111,
+  "id": "ks719t3fyng4gjp2pepgmstznx7t5m2e",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-0-0",
+  "order": 0,
+  "parts": [
+    {
+      "text": "Who are you?",
+      "type": "text"
+    }
+  ],
+  "role": "user",
+  "status": "success",
+  "stepOrder": 0,
+  "text": "Who are you?"
+}
+ LOG  ==============================
+ LOG  === CONVEX STREAMING DEBUG ===
+ LOG  Status (stringified): "Exhausted"
+ LOG  Message count: 3
+ LOG  Message 0 (stringified): {
+  "_creationTime": 1761434560942.4111,
+  "id": "ks719t3fyng4gjp2pepgmstznx7t5m2e",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-0-0",
+  "order": 0,
+  "parts": [
+    {
+      "text": "Who are you?",
+      "type": "text"
+    }
+  ],
+  "role": "user",
+  "status": "success",
+  "stepOrder": 0,
+  "text": "Who are you?"
+}
+ LOG  Message 1 (stringified): {
+  "_creationTime": 1761434561618.3853,
+  "id": "ks77xb66zh6e0hh8k8rgvcpxnh7t4xps",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-1-0",
+  "order": 1,
+  "parts": [
+    {
+      "text": "Who are you?",
+      "type": "text"
+    }
+  ],
+  "role": "user",
+  "status": "success",
+  "stepOrder": 0,
+  "text": "Who are you?"
+}
+ LOG  Message 2 (stringified): {
+  "_creationTime": 1761434561618.3855,
+  "id": "ks771hngkmr7qg0dm7g079y2bs7t48yt",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-1-1",
+  "order": 1,
+  "parts": [],
+  "role": "assistant",
+  "status": "pending",
+  "stepOrder": 1,
+  "text": ""
+}
+ LOG  ==============================
+ LOG  === CONVEX STREAMING DEBUG ===
+ LOG  Status (stringified): "Exhausted"
+ LOG  Message count: 3
+ LOG  Message 0 (stringified): {
+  "_creationTime": 1761434560942.4111,
+  "id": "ks719t3fyng4gjp2pepgmstznx7t5m2e",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-0-0",
+  "order": 0,
+  "parts": [
+    {
+      "text": "Who are you?",
+      "type": "text"
+    }
+  ],
+  "role": "user",
+  "status": "success",
+  "stepOrder": 0,
+  "text": "Who are you?"
+}
+ LOG  Message 1 (stringified): {
+  "_creationTime": 1761434561618.3853,
+  "id": "ks77xb66zh6e0hh8k8rgvcpxnh7t4xps",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-1-0",
+  "order": 1,
+  "parts": [
+    {
+      "text": "Who are you?",
+      "type": "text"
+    }
+  ],
+  "role": "user",
+  "status": "success",
+  "stepOrder": 0,
+  "text": "Who are you?"
+}
+ LOG  Message 2 (stringified): {
+  "_creationTime": 1761434561618.3855,
+  "id": "ks771hngkmr7qg0dm7g079y2bs7t48yt",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-1-1",
+  "order": 1,
+  "parts": [],
+  "role": "assistant",
+  "status": "pending",
+  "stepOrder": 1,
+  "text": ""
+}
+ LOG  ==============================
+ LOG  === CONVEX STREAMING DEBUG ===
+ LOG  Status (stringified): "Exhausted"
+ LOG  Message count: 3
+ LOG  Message 0 (stringified): {
+  "_creationTime": 1761434560942.4111,
+  "id": "ks719t3fyng4gjp2pepgmstznx7t5m2e",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-0-0",
+  "order": 0,
+  "parts": [
+    {
+      "text": "Who are you?",
+      "type": "text"
+    }
+  ],
+  "role": "user",
+  "status": "success",
+  "stepOrder": 0,
+  "text": "Who are you?"
+}
+ LOG  Message 1 (stringified): {
+  "_creationTime": 1761434561618.3853,
+  "id": "ks77xb66zh6e0hh8k8rgvcpxnh7t4xps",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-1-0",
+  "order": 1,
+  "parts": [
+    {
+      "text": "Who are you?",
+      "type": "text"
+    }
+  ],
+  "role": "user",
+  "status": "success",
+  "stepOrder": 0,
+  "text": "Who are you?"
+}
+ LOG  Message 2 (stringified): {
+  "_creationTime": 1761434561618.3855,
+  "id": "ks771hngkmr7qg0dm7g079y2bs7t48yt",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-1-1",
+  "order": 1,
+  "parts": [],
+  "role": "assistant",
+  "status": "pending",
+  "stepOrder": 1,
+  "text": ""
+}
+ LOG  ==============================
+ LOG  === CONVEX STREAMING DEBUG ===
+ LOG  Status (stringified): "Exhausted"
+ LOG  Message count: 3
+ LOG  Message 0 (stringified): {
+  "_creationTime": 1761434560942.4111,
+  "id": "ks719t3fyng4gjp2pepgmstznx7t5m2e",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-0-0",
+  "order": 0,
+  "parts": [
+    {
+      "text": "Who are you?",
+      "type": "text"
+    }
+  ],
+  "role": "user",
+  "status": "success",
+  "stepOrder": 0,
+  "text": "Who are you?"
+}
+ LOG  Message 1 (stringified): {
+  "_creationTime": 1761434561618.3853,
+  "id": "ks77xb66zh6e0hh8k8rgvcpxnh7t4xps",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-1-0",
+  "order": 1,
+  "parts": [
+    {
+      "text": "Who are you?",
+      "type": "text"
+    }
+  ],
+  "role": "user",
+  "status": "success",
+  "stepOrder": 0,
+  "text": "Who are you?"
+}
+ LOG  Message 2 (stringified): {
+  "_creationTime": 1761434561618.3855,
+  "id": "ks771hngkmr7qg0dm7g079y2bs7t48yt",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-1-1",
+  "order": 1,
+  "parts": [],
+  "role": "assistant",
+  "status": "pending",
+  "stepOrder": 1,
+  "text": ""
+}
+ LOG  ==============================
+ LOG  === CONVEX STREAMING DEBUG ===
+ LOG  Status (stringified): "Exhausted"
+ LOG  Message count: 3
+ LOG  Message 0 (stringified): {
+  "_creationTime": 1761434560942.4111,
+  "id": "ks719t3fyng4gjp2pepgmstznx7t5m2e",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-0-0",
+  "order": 0,
+  "parts": [
+    {
+      "text": "Who are you?",
+      "type": "text"
+    }
+  ],
+  "role": "user",
+  "status": "success",
+  "stepOrder": 0,
+  "text": "Who are you?"
+}
+ LOG  Message 1 (stringified): {
+  "_creationTime": 1761434561618.3853,
+  "id": "ks77xb66zh6e0hh8k8rgvcpxnh7t4xps",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-1-0",
+  "order": 1,
+  "parts": [
+    {
+      "text": "Who are you?",
+      "type": "text"
+    }
+  ],
+  "role": "user",
+  "status": "success",
+  "stepOrder": 0,
+  "text": "Who are you?"
+}
+ LOG  Message 2 (stringified): {
+  "_creationTime": 1761434561618.3855,
+  "id": "ks771hngkmr7qg0dm7g079y2bs7t48yt",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-1-1",
+  "order": 1,
+  "parts": [],
+  "role": "assistant",
+  "status": "pending",
+  "stepOrder": 1,
+  "text": ""
+}
+ LOG  ==============================
+ LOG  === CONVEX STREAMING DEBUG ===
+ LOG  Status (stringified): "Exhausted"
+ LOG  Message count: 3
+ LOG  Message 0 (stringified): {
+  "_creationTime": 1761434560942.4111,
+  "id": "ks719t3fyng4gjp2pepgmstznx7t5m2e",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-0-0",
+  "order": 0,
+  "parts": [
+    {
+      "text": "Who are you?",
+      "type": "text"
+    }
+  ],
+  "role": "user",
+  "status": "success",
+  "stepOrder": 0,
+  "text": "Who are you?"
+}
+ LOG  Message 1 (stringified): {
+  "_creationTime": 1761434561618.3853,
+  "id": "ks77xb66zh6e0hh8k8rgvcpxnh7t4xps",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-1-0",
+  "order": 1,
+  "parts": [
+    {
+      "text": "Who are you?",
+      "type": "text"
+    }
+  ],
+  "role": "user",
+  "status": "success",
+  "stepOrder": 0,
+  "text": "Who are you?"
+}
+ LOG  Message 2 (stringified): {
+  "id": "stream:m173y2e5p56e9b00bsk7w2gycd7t4hkx",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-1-1",
+  "order": 1,
+  "stepOrder": 1,
+  "status": "streaming",
+  "agentName": "chatAgent",
+  "text": "",
+  "_creationTime": 1761434562104,
+  "role": "assistant",
+  "parts": []
+}
+ LOG  ==============================
+ LOG  === CONVEX STREAMING DEBUG ===
+ LOG  Status (stringified): "Exhausted"
+ LOG  Message count: 3
+ LOG  Message 0 (stringified): {
+  "_creationTime": 1761434560942.4111,
+  "id": "ks719t3fyng4gjp2pepgmstznx7t5m2e",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-0-0",
+  "order": 0,
+  "parts": [
+    {
+      "text": "Who are you?",
+      "type": "text"
+    }
+  ],
+  "role": "user",
+  "status": "success",
+  "stepOrder": 0,
+  "text": "Who are you?"
+}
+ LOG  Message 1 (stringified): {
+  "_creationTime": 1761434561618.3853,
+  "id": "ks77xb66zh6e0hh8k8rgvcpxnh7t4xps",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-1-0",
+  "order": 1,
+  "parts": [
+    {
+      "text": "Who are you?",
+      "type": "text"
+    }
+  ],
+  "role": "user",
+  "status": "success",
+  "stepOrder": 0,
+  "text": "Who are you?"
+}
+ LOG  Message 2 (stringified): {
+  "id": "stream:m173y2e5p56e9b00bsk7w2gycd7t4hkx",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-1-1",
+  "order": 1,
+  "stepOrder": 1,
+  "status": "streaming",
+  "agentName": "chatAgent",
+  "text": "",
+  "_creationTime": 1761434562104,
+  "role": "assistant",
+  "parts": []
+}
+ LOG  ==============================
+ LOG  === CONVEX STREAMING DEBUG ===
+ LOG  Status (stringified): "Exhausted"
+ LOG  Message count: 3
+ LOG  Message 0 (stringified): {
+  "_creationTime": 1761434560942.4111,
+  "id": "ks719t3fyng4gjp2pepgmstznx7t5m2e",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-0-0",
+  "order": 0,
+  "parts": [
+    {
+      "text": "Who are you?",
+      "type": "text"
+    }
+  ],
+  "role": "user",
+  "status": "success",
+  "stepOrder": 0,
+  "text": "Who are you?"
+}
+ LOG  Message 1 (stringified): {
+  "_creationTime": 1761434561618.3853,
+  "id": "ks77xb66zh6e0hh8k8rgvcpxnh7t4xps",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-1-0",
+  "order": 1,
+  "parts": [
+    {
+      "text": "Who are you?",
+      "type": "text"
+    }
+  ],
+  "role": "user",
+  "status": "success",
+  "stepOrder": 0,
+  "text": "Who are you?"
+}
+ LOG  Message 2 (stringified): {
+  "id": "stream:m173y2e5p56e9b00bsk7w2gycd7t4hkx",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-1-1",
+  "order": 1,
+  "stepOrder": 1,
+  "status": "streaming",
+  "agentName": "chatAgent",
+  "text": "",
+  "_creationTime": 1761434562104,
+  "role": "assistant",
+  "parts": []
+}
+ LOG  ==============================
+ LOG  === CONVEX STREAMING DEBUG ===
+ LOG  Status (stringified): "Exhausted"
+ LOG  Message count: 3
+ LOG  Message 0 (stringified): {
+  "_creationTime": 1761434560942.4111,
+  "id": "ks719t3fyng4gjp2pepgmstznx7t5m2e",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-0-0",
+  "order": 0,
+  "parts": [
+    {
+      "text": "Who are you?",
+      "type": "text"
+    }
+  ],
+  "role": "user",
+  "status": "success",
+  "stepOrder": 0,
+  "text": "Who are you?"
+}
+ LOG  Message 1 (stringified): {
+  "_creationTime": 1761434561618.3853,
+  "id": "ks77xb66zh6e0hh8k8rgvcpxnh7t4xps",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-1-0",
+  "order": 1,
+  "parts": [
+    {
+      "text": "Who are you?",
+      "type": "text"
+    }
+  ],
+  "role": "user",
+  "status": "success",
+  "stepOrder": 0,
+  "text": "Who are you?"
+}
+ LOG  Message 2 (stringified): {
+  "id": "stream:m173y2e5p56e9b00bsk7w2gycd7t4hkx",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-1-1",
+  "order": 1,
+  "stepOrder": 1,
+  "status": "streaming",
+  "agentName": "chatAgent",
+  "text": "",
+  "_creationTime": 1761434562104,
+  "role": "assistant",
+  "parts": []
+}
+ LOG  ==============================
+ LOG  === CONVEX STREAMING DEBUG ===
+ LOG  Status (stringified): "Exhausted"
+ LOG  Message count: 3
+ LOG  Message 0 (stringified): {
+  "_creationTime": 1761434560942.4111,
+  "id": "ks719t3fyng4gjp2pepgmstznx7t5m2e",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-0-0",
+  "order": 0,
+  "parts": [
+    {
+      "text": "Who are you?",
+      "type": "text"
+    }
+  ],
+  "role": "user",
+  "status": "success",
+  "stepOrder": 0,
+  "text": "Who are you?"
+}
+ LOG  Message 1 (stringified): {
+  "_creationTime": 1761434561618.3853,
+  "id": "ks77xb66zh6e0hh8k8rgvcpxnh7t4xps",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-1-0",
+  "order": 1,
+  "parts": [
+    {
+      "text": "Who are you?",
+      "type": "text"
+    }
+  ],
+  "role": "user",
+  "status": "success",
+  "stepOrder": 0,
+  "text": "Who are you?"
+}
+ LOG  Message 2 (stringified): {
+  "id": "stream:m173y2e5p56e9b00bsk7w2gycd7t4hkx",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-1-1",
+  "order": 1,
+  "stepOrder": 1,
+  "status": "streaming",
+  "agentName": "chatAgent",
+  "text": "",
+  "_creationTime": 1761434562590,
+  "role": "assistant",
+  "parts": [
+    {
+      "type": "step-start"
+    },
+    {
+      "type": "text",
+      "text": "",
+      "providerMetadata": {
+        "openai": {
+          "itemId": "msg_0991bff97633192e0068fd5bc26ef0819eafc3ca73099f7ed4"
+        }
+      },
+      "state": "streaming"
+    }
+  ]
+}
+ LOG  ==============================
+ LOG  === CONVEX STREAMING DEBUG ===
+ LOG  Status (stringified): "Exhausted"
+ LOG  Message count: 3
+ LOG  Message 0 (stringified): {
+  "_creationTime": 1761434560942.4111,
+  "id": "ks719t3fyng4gjp2pepgmstznx7t5m2e",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-0-0",
+  "order": 0,
+  "parts": [
+    {
+      "text": "Who are you?",
+      "type": "text"
+    }
+  ],
+  "role": "user",
+  "status": "success",
+  "stepOrder": 0,
+  "text": "Who are you?"
+}
+ LOG  Message 1 (stringified): {
+  "_creationTime": 1761434561618.3853,
+  "id": "ks77xb66zh6e0hh8k8rgvcpxnh7t4xps",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-1-0",
+  "order": 1,
+  "parts": [
+    {
+      "text": "Who are you?",
+      "type": "text"
+    }
+  ],
+  "role": "user",
+  "status": "success",
+  "stepOrder": 0,
+  "text": "Who are you?"
+}
+ LOG  Message 2 (stringified): {
+  "id": "stream:m173y2e5p56e9b00bsk7w2gycd7t4hkx",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-1-1",
+  "order": 1,
+  "stepOrder": 1,
+  "status": "streaming",
+  "agentName": "chatAgent",
+  "text": "",
+  "_creationTime": 1761434562590,
+  "role": "assistant",
+  "parts": [
+    {
+      "type": "step-start"
+    },
+    {
+      "type": "text",
+      "text": "",
+      "providerMetadata": {
+        "openai": {
+          "itemId": "msg_0991bff97633192e0068fd5bc26ef0819eafc3ca73099f7ed4"
+        }
+      },
+      "state": "streaming"
+    }
+  ]
+}
+ LOG  ==============================
+ LOG  === CONVEX STREAMING DEBUG ===
+ LOG  Status (stringified): "Exhausted"
+ LOG  Message count: 3
+ LOG  Message 0 (stringified): {
+  "_creationTime": 1761434560942.4111,
+  "id": "ks719t3fyng4gjp2pepgmstznx7t5m2e",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-0-0",
+  "order": 0,
+  "parts": [
+    {
+      "text": "Who are you?",
+      "type": "text"
+    }
+  ],
+  "role": "user",
+  "status": "success",
+  "stepOrder": 0,
+  "text": "Who are you?"
+}
+ LOG  Message 1 (stringified): {
+  "_creationTime": 1761434561618.3853,
+  "id": "ks77xb66zh6e0hh8k8rgvcpxnh7t4xps",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-1-0",
+  "order": 1,
+  "parts": [
+    {
+      "text": "Who are you?",
+      "type": "text"
+    }
+  ],
+  "role": "user",
+  "status": "success",
+  "stepOrder": 0,
+  "text": "Who are you?"
+}
+ LOG  Message 2 (stringified): {
+  "id": "stream:m173y2e5p56e9b00bsk7w2gycd7t4hkx",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-1-1",
+  "order": 1,
+  "stepOrder": 1,
+  "status": "streaming",
+  "agentName": "chatAgent",
+  "text": "",
+  "_creationTime": 1761434562590,
+  "role": "assistant",
+  "parts": [
+    {
+      "type": "step-start"
+    },
+    {
+      "type": "text",
+      "text": "",
+      "providerMetadata": {
+        "openai": {
+          "itemId": "msg_0991bff97633192e0068fd5bc26ef0819eafc3ca73099f7ed4"
+        }
+      },
+      "state": "streaming"
+    }
+  ]
+}
+ LOG  ==============================
+ LOG  === CONVEX STREAMING DEBUG ===
+ LOG  Status (stringified): "Exhausted"
+ LOG  Message count: 3
+ LOG  Message 0 (stringified): {
+  "_creationTime": 1761434560942.4111,
+  "id": "ks719t3fyng4gjp2pepgmstznx7t5m2e",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-0-0",
+  "order": 0,
+  "parts": [
+    {
+      "text": "Who are you?",
+      "type": "text"
+    }
+  ],
+  "role": "user",
+  "status": "success",
+  "stepOrder": 0,
+  "text": "Who are you?"
+}
+ LOG  Message 1 (stringified): {
+  "_creationTime": 1761434561618.3853,
+  "id": "ks77xb66zh6e0hh8k8rgvcpxnh7t4xps",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-1-0",
+  "order": 1,
+  "parts": [
+    {
+      "text": "Who are you?",
+      "type": "text"
+    }
+  ],
+  "role": "user",
+  "status": "success",
+  "stepOrder": 0,
+  "text": "Who are you?"
+}
+ LOG  Message 2 (stringified): {
+  "id": "stream:m173y2e5p56e9b00bsk7w2gycd7t4hkx",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-1-1",
+  "order": 1,
+  "stepOrder": 1,
+  "status": "streaming",
+  "agentName": "chatAgent",
+  "text": "",
+  "_creationTime": 1761434562590,
+  "role": "assistant",
+  "parts": [
+    {
+      "type": "step-start"
+    },
+    {
+      "type": "text",
+      "text": "",
+      "providerMetadata": {
+        "openai": {
+          "itemId": "msg_0991bff97633192e0068fd5bc26ef0819eafc3ca73099f7ed4"
+        }
+      },
+      "state": "streaming"
+    }
+  ]
+}
+ LOG  ==============================
+ LOG  === CONVEX STREAMING DEBUG ===
+ LOG  Status (stringified): "Exhausted"
+ LOG  Message count: 3
+ LOG  Message 0 (stringified): {
+  "_creationTime": 1761434560942.4111,
+  "id": "ks719t3fyng4gjp2pepgmstznx7t5m2e",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-0-0",
+  "order": 0,
+  "parts": [
+    {
+      "text": "Who are you?",
+      "type": "text"
+    }
+  ],
+  "role": "user",
+  "status": "success",
+  "stepOrder": 0,
+  "text": "Who are you?"
+}
+ LOG  Message 1 (stringified): {
+  "_creationTime": 1761434561618.3853,
+  "id": "ks77xb66zh6e0hh8k8rgvcpxnh7t4xps",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-1-0",
+  "order": 1,
+  "parts": [
+    {
+      "text": "Who are you?",
+      "type": "text"
+    }
+  ],
+  "role": "user",
+  "status": "success",
+  "stepOrder": 0,
+  "text": "Who are you?"
+}
+ LOG  Message 2 (stringified): {
+  "id": "stream:m173y2e5p56e9b00bsk7w2gycd7t4hkx",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-1-1",
+  "order": 1,
+  "stepOrder": 1,
+  "status": "streaming",
+  "agentName": "chatAgent",
+  "text": "I’m your ",
+  "_creationTime": 1761434562902,
+  "role": "assistant",
+  "parts": [
+    {
+      "type": "step-start"
+    },
+    {
+      "type": "text",
+      "text": "I’m your ",
+      "providerMetadata": {
+        "openai": {
+          "itemId": "msg_0991bff97633192e0068fd5bc26ef0819eafc3ca73099f7ed4"
+        }
+      },
+      "state": "streaming"
+    }
+  ]
+}
+ LOG  ==============================
+ LOG  === CONVEX STREAMING DEBUG ===
+ LOG  Status (stringified): "Exhausted"
+ LOG  Message count: 3
+ LOG  Message 0 (stringified): {
+  "_creationTime": 1761434560942.4111,
+  "id": "ks719t3fyng4gjp2pepgmstznx7t5m2e",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-0-0",
+  "order": 0,
+  "parts": [
+    {
+      "text": "Who are you?",
+      "type": "text"
+    }
+  ],
+  "role": "user",
+  "status": "success",
+  "stepOrder": 0,
+  "text": "Who are you?"
+}
+ LOG  Message 1 (stringified): {
+  "_creationTime": 1761434561618.3853,
+  "id": "ks77xb66zh6e0hh8k8rgvcpxnh7t4xps",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-1-0",
+  "order": 1,
+  "parts": [
+    {
+      "text": "Who are you?",
+      "type": "text"
+    }
+  ],
+  "role": "user",
+  "status": "success",
+  "stepOrder": 0,
+  "text": "Who are you?"
+}
+ LOG  Message 2 (stringified): {
+  "id": "stream:m173y2e5p56e9b00bsk7w2gycd7t4hkx",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-1-1",
+  "order": 1,
+  "stepOrder": 1,
+  "status": "streaming",
+  "agentName": "chatAgent",
+  "text": "I’m your ",
+  "_creationTime": 1761434562902,
+  "role": "assistant",
+  "parts": [
+    {
+      "type": "step-start"
+    },
+    {
+      "type": "text",
+      "text": "I’m your ",
+      "providerMetadata": {
+        "openai": {
+          "itemId": "msg_0991bff97633192e0068fd5bc26ef0819eafc3ca73099f7ed4"
+        }
+      },
+      "state": "streaming"
+    }
+  ]
+}
+ LOG  ==============================
+ LOG  === CONVEX STREAMING DEBUG ===
+ LOG  Status (stringified): "Exhausted"
+ LOG  Message count: 3
+ LOG  Message 0 (stringified): {
+  "_creationTime": 1761434560942.4111,
+  "id": "ks719t3fyng4gjp2pepgmstznx7t5m2e",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-0-0",
+  "order": 0,
+  "parts": [
+    {
+      "text": "Who are you?",
+      "type": "text"
+    }
+  ],
+  "role": "user",
+  "status": "success",
+  "stepOrder": 0,
+  "text": "Who are you?"
+}
+ LOG  Message 1 (stringified): {
+  "_creationTime": 1761434561618.3853,
+  "id": "ks77xb66zh6e0hh8k8rgvcpxnh7t4xps",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-1-0",
+  "order": 1,
+  "parts": [
+    {
+      "text": "Who are you?",
+      "type": "text"
+    }
+  ],
+  "role": "user",
+  "status": "success",
+  "stepOrder": 0,
+  "text": "Who are you?"
+}
+ LOG  Message 2 (stringified): {
+  "id": "stream:m173y2e5p56e9b00bsk7w2gycd7t4hkx",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-1-1",
+  "order": 1,
+  "stepOrder": 1,
+  "status": "streaming",
+  "agentName": "chatAgent",
+  "text": "I’m your ",
+  "_creationTime": 1761434562902,
+  "role": "assistant",
+  "parts": [
+    {
+      "type": "step-start"
+    },
+    {
+      "type": "text",
+      "text": "I’m your ",
+      "providerMetadata": {
+        "openai": {
+          "itemId": "msg_0991bff97633192e0068fd5bc26ef0819eafc3ca73099f7ed4"
+        }
+      },
+      "state": "streaming"
+    }
+  ]
+}
+ LOG  ==============================
+ LOG  === CONVEX STREAMING DEBUG ===
+ LOG  Status (stringified): "Exhausted"
+ LOG  Message count: 3
+ LOG  Message 0 (stringified): {
+  "_creationTime": 1761434560942.4111,
+  "id": "ks719t3fyng4gjp2pepgmstznx7t5m2e",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-0-0",
+  "order": 0,
+  "parts": [
+    {
+      "text": "Who are you?",
+      "type": "text"
+    }
+  ],
+  "role": "user",
+  "status": "success",
+  "stepOrder": 0,
+  "text": "Who are you?"
+}
+ LOG  Message 1 (stringified): {
+  "_creationTime": 1761434561618.3853,
+  "id": "ks77xb66zh6e0hh8k8rgvcpxnh7t4xps",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-1-0",
+  "order": 1,
+  "parts": [
+    {
+      "text": "Who are you?",
+      "type": "text"
+    }
+  ],
+  "role": "user",
+  "status": "success",
+  "stepOrder": 0,
+  "text": "Who are you?"
+}
+ LOG  Message 2 (stringified): {
+  "id": "stream:m173y2e5p56e9b00bsk7w2gycd7t4hkx",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-1-1",
+  "order": 1,
+  "stepOrder": 1,
+  "status": "streaming",
+  "agentName": "chatAgent",
+  "text": "I’m your friendly assistant, here to help you with any questions or information you might need! ",
+  "_creationTime": 1761434563148,
+  "role": "assistant",
+  "parts": [
+    {
+      "type": "step-start"
+    },
+    {
+      "type": "text",
+      "text": "I’m your friendly assistant, here to help you with any questions or information you might need! ",
+      "providerMetadata": {
+        "openai": {
+          "itemId": "msg_0991bff97633192e0068fd5bc26ef0819eafc3ca73099f7ed4"
+        }
+      },
+      "state": "streaming"
+    }
+  ]
+}
+ LOG  ==============================
+ LOG  === CONVEX STREAMING DEBUG ===
+ LOG  Status (stringified): "Exhausted"
+ LOG  Message count: 3
+ LOG  Message 0 (stringified): {
+  "_creationTime": 1761434560942.4111,
+  "id": "ks719t3fyng4gjp2pepgmstznx7t5m2e",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-0-0",
+  "order": 0,
+  "parts": [
+    {
+      "text": "Who are you?",
+      "type": "text"
+    }
+  ],
+  "role": "user",
+  "status": "success",
+  "stepOrder": 0,
+  "text": "Who are you?"
+}
+ LOG  Message 1 (stringified): {
+  "_creationTime": 1761434561618.3853,
+  "id": "ks77xb66zh6e0hh8k8rgvcpxnh7t4xps",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-1-0",
+  "order": 1,
+  "parts": [
+    {
+      "text": "Who are you?",
+      "type": "text"
+    }
+  ],
+  "role": "user",
+  "status": "success",
+  "stepOrder": 0,
+  "text": "Who are you?"
+}
+ LOG  Message 2 (stringified): {
+  "id": "stream:m173y2e5p56e9b00bsk7w2gycd7t4hkx",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-1-1",
+  "order": 1,
+  "stepOrder": 1,
+  "status": "streaming",
+  "agentName": "chatAgent",
+  "text": "I’m your friendly assistant, here to help you with any questions or information you might need! ",
+  "_creationTime": 1761434563148,
+  "role": "assistant",
+  "parts": [
+    {
+      "type": "step-start"
+    },
+    {
+      "type": "text",
+      "text": "I’m your friendly assistant, here to help you with any questions or information you might need! ",
+      "providerMetadata": {
+        "openai": {
+          "itemId": "msg_0991bff97633192e0068fd5bc26ef0819eafc3ca73099f7ed4"
+        }
+      },
+      "state": "streaming"
+    }
+  ]
+}
+ LOG  ==============================
+ LOG  === CONVEX STREAMING DEBUG ===
+ LOG  Status (stringified): "Exhausted"
+ LOG  Message count: 3
+ LOG  Message 0 (stringified): {
+  "_creationTime": 1761434560942.4111,
+  "id": "ks719t3fyng4gjp2pepgmstznx7t5m2e",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-0-0",
+  "order": 0,
+  "parts": [
+    {
+      "text": "Who are you?",
+      "type": "text"
+    }
+  ],
+  "role": "user",
+  "status": "success",
+  "stepOrder": 0,
+  "text": "Who are you?"
+}
+ LOG  Message 1 (stringified): {
+  "_creationTime": 1761434561618.3853,
+  "id": "ks77xb66zh6e0hh8k8rgvcpxnh7t4xps",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-1-0",
+  "order": 1,
+  "parts": [
+    {
+      "text": "Who are you?",
+      "type": "text"
+    }
+  ],
+  "role": "user",
+  "status": "success",
+  "stepOrder": 0,
+  "text": "Who are you?"
+}
+ LOG  Message 2 (stringified): {
+  "_creationTime": 1761434561618.3855,
+  "agentName": "chatAgent",
+  "id": "ks771hngkmr7qg0dm7g079y2bs7t48yt",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-1-1",
+  "order": 1,
+  "parts": [
+    {
+      "providerMetadata": {
+        "openai": {
+          "responseId": "resp_0991bff97633192e0068fd5bc1c214819ead51d6ee0976aa42",
+          "serviceTier": "default"
+        }
+      },
+      "providerOptions": {
+        "openai": {
+          "itemId": "msg_0991bff97633192e0068fd5bc26ef0819eafc3ca73099f7ed4"
+        }
+      },
+      "state": "done",
+      "text": "I’m your friendly assistant, here to help you with any questions or information you might need! What’s on your mind today?",
+      "type": "text"
+    }
+  ],
+  "role": "assistant",
+  "status": "success",
+  "stepOrder": 1,
+  "text": "I’m your friendly assistant, here to help you with any questions or information you might need! What’s on your mind today?"
+}
+ LOG  ==============================
+ LOG  === CONVEX STREAMING DEBUG ===
+ LOG  Status (stringified): "Exhausted"
+ LOG  Message count: 3
+ LOG  Message 0 (stringified): {
+  "_creationTime": 1761434560942.4111,
+  "id": "ks719t3fyng4gjp2pepgmstznx7t5m2e",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-0-0",
+  "order": 0,
+  "parts": [
+    {
+      "text": "Who are you?",
+      "type": "text"
+    }
+  ],
+  "role": "user",
+  "status": "success",
+  "stepOrder": 0,
+  "text": "Who are you?"
+}
+ LOG  Message 1 (stringified): {
+  "_creationTime": 1761434561618.3853,
+  "id": "ks77xb66zh6e0hh8k8rgvcpxnh7t4xps",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-1-0",
+  "order": 1,
+  "parts": [
+    {
+      "text": "Who are you?",
+      "type": "text"
+    }
+  ],
+  "role": "user",
+  "status": "success",
+  "stepOrder": 0,
+  "text": "Who are you?"
+}
+ LOG  Message 2 (stringified): {
+  "_creationTime": 1761434561618.3855,
+  "agentName": "chatAgent",
+  "id": "ks771hngkmr7qg0dm7g079y2bs7t48yt",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-1-1",
+  "order": 1,
+  "parts": [
+    {
+      "providerMetadata": {
+        "openai": {
+          "responseId": "resp_0991bff97633192e0068fd5bc1c214819ead51d6ee0976aa42",
+          "serviceTier": "default"
+        }
+      },
+      "providerOptions": {
+        "openai": {
+          "itemId": "msg_0991bff97633192e0068fd5bc26ef0819eafc3ca73099f7ed4"
+        }
+      },
+      "state": "done",
+      "text": "I’m your friendly assistant, here to help you with any questions or information you might need! What’s on your mind today?",
+      "type": "text"
+    }
+  ],
+  "role": "assistant",
+  "status": "success",
+  "stepOrder": 1,
+  "text": "I’m your friendly assistant, here to help you with any questions or information you might need! What’s on your mind today?"
+}
+ LOG  ==============================
+ LOG  === CONVEX STREAMING DEBUG ===
+ LOG  Status (stringified): "Exhausted"
+ LOG  Message count: 3
+ LOG  Message 0 (stringified): {
+  "_creationTime": 1761434560942.4111,
+  "id": "ks719t3fyng4gjp2pepgmstznx7t5m2e",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-0-0",
+  "order": 0,
+  "parts": [
+    {
+      "text": "Who are you?",
+      "type": "text"
+    }
+  ],
+  "role": "user",
+  "status": "success",
+  "stepOrder": 0,
+  "text": "Who are you?"
+}
+ LOG  Message 1 (stringified): {
+  "_creationTime": 1761434561618.3853,
+  "id": "ks77xb66zh6e0hh8k8rgvcpxnh7t4xps",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-1-0",
+  "order": 1,
+  "parts": [
+    {
+      "text": "Who are you?",
+      "type": "text"
+    }
+  ],
+  "role": "user",
+  "status": "success",
+  "stepOrder": 0,
+  "text": "Who are you?"
+}
+ LOG  Message 2 (stringified): {
+  "_creationTime": 1761434561618.3855,
+  "agentName": "chatAgent",
+  "id": "ks771hngkmr7qg0dm7g079y2bs7t48yt",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-1-1",
+  "order": 1,
+  "parts": [
+    {
+      "providerMetadata": {
+        "openai": {
+          "responseId": "resp_0991bff97633192e0068fd5bc1c214819ead51d6ee0976aa42",
+          "serviceTier": "default"
+        }
+      },
+      "providerOptions": {
+        "openai": {
+          "itemId": "msg_0991bff97633192e0068fd5bc26ef0819eafc3ca73099f7ed4"
+        }
+      },
+      "state": "done",
+      "text": "I’m your friendly assistant, here to help you with any questions or information you might need! What’s on your mind today?",
+      "type": "text"
+    }
+  ],
+  "role": "assistant",
+  "status": "success",
+  "stepOrder": 1,
+  "text": "I’m your friendly assistant, here to help you with any questions or information you might need! What’s on your mind today?"
+}
+ LOG  ==============================
+ LOG  === CONVEX STREAMING DEBUG ===
+ LOG  Status (stringified): "Exhausted"
+ LOG  Message count: 3
+ LOG  Message 0 (stringified): {
+  "_creationTime": 1761434560942.4111,
+  "id": "ks719t3fyng4gjp2pepgmstznx7t5m2e",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-0-0",
+  "order": 0,
+  "parts": [
+    {
+      "text": "Who are you?",
+      "type": "text"
+    }
+  ],
+  "role": "user",
+  "status": "success",
+  "stepOrder": 0,
+  "text": "Who are you?"
+}
+ LOG  Message 1 (stringified): {
+  "_creationTime": 1761434561618.3853,
+  "id": "ks77xb66zh6e0hh8k8rgvcpxnh7t4xps",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-1-0",
+  "order": 1,
+  "parts": [
+    {
+      "text": "Who are you?",
+      "type": "text"
+    }
+  ],
+  "role": "user",
+  "status": "success",
+  "stepOrder": 0,
+  "text": "Who are you?"
+}
+ LOG  Message 2 (stringified): {
+  "_creationTime": 1761434561618.3855,
+  "agentName": "chatAgent",
+  "id": "ks771hngkmr7qg0dm7g079y2bs7t48yt",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-1-1",
+  "order": 1,
+  "parts": [
+    {
+      "providerMetadata": {
+        "openai": {
+          "responseId": "resp_0991bff97633192e0068fd5bc1c214819ead51d6ee0976aa42",
+          "serviceTier": "default"
+        }
+      },
+      "providerOptions": {
+        "openai": {
+          "itemId": "msg_0991bff97633192e0068fd5bc26ef0819eafc3ca73099f7ed4"
+        }
+      },
+      "state": "done",
+      "text": "I’m your friendly assistant, here to help you with any questions or information you might need! What’s on your mind today?",
+      "type": "text"
+    }
+  ],
+  "role": "assistant",
+  "status": "success",
+  "stepOrder": 1,
+  "text": "I’m your friendly assistant, here to help you with any questions or information you might need! What’s on your mind today?"
+}
+ LOG  ==============================
+ LOG  === CONVEX STREAMING DEBUG ===
+ LOG  Status (stringified): "Exhausted"
+ LOG  Message count: 3
+ LOG  Message 0 (stringified): {
+  "_creationTime": 1761434560942.4111,
+  "id": "ks719t3fyng4gjp2pepgmstznx7t5m2e",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-0-0",
+  "order": 0,
+  "parts": [
+    {
+      "text": "Who are you?",
+      "type": "text"
+    }
+  ],
+  "role": "user",
+  "status": "success",
+  "stepOrder": 0,
+  "text": "Who are you?"
+}
+ LOG  Message 1 (stringified): {
+  "_creationTime": 1761434561618.3853,
+  "id": "ks77xb66zh6e0hh8k8rgvcpxnh7t4xps",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-1-0",
+  "order": 1,
+  "parts": [
+    {
+      "text": "Who are you?",
+      "type": "text"
+    }
+  ],
+  "role": "user",
+  "status": "success",
+  "stepOrder": 0,
+  "text": "Who are you?"
+}
+ LOG  Message 2 (stringified): {
+  "_creationTime": 1761434561618.3855,
+  "agentName": "chatAgent",
+  "id": "ks771hngkmr7qg0dm7g079y2bs7t48yt",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-1-1",
+  "order": 1,
+  "parts": [
+    {
+      "providerMetadata": {
+        "openai": {
+          "responseId": "resp_0991bff97633192e0068fd5bc1c214819ead51d6ee0976aa42",
+          "serviceTier": "default"
+        }
+      },
+      "providerOptions": {
+        "openai": {
+          "itemId": "msg_0991bff97633192e0068fd5bc26ef0819eafc3ca73099f7ed4"
+        }
+      },
+      "state": "done",
+      "text": "I’m your friendly assistant, here to help you with any questions or information you might need! What’s on your mind today?",
+      "type": "text"
+    }
+  ],
+  "role": "assistant",
+  "status": "success",
+  "stepOrder": 1,
+  "text": "I’m your friendly assistant, here to help you with any questions or information you might need! What’s on your mind today?"
+}
+ LOG  ==============================
+ LOG  === CONVEX STREAMING DEBUG ===
+ LOG  Status (stringified): "Exhausted"
+ LOG  Message count: 3
+ LOG  Message 0 (stringified): {
+  "_creationTime": 1761434560942.4111,
+  "id": "ks719t3fyng4gjp2pepgmstznx7t5m2e",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-0-0",
+  "order": 0,
+  "parts": [
+    {
+      "text": "Who are you?",
+      "type": "text"
+    }
+  ],
+  "role": "user",
+  "status": "success",
+  "stepOrder": 0,
+  "text": "Who are you?"
+}
+ LOG  Message 1 (stringified): {
+  "_creationTime": 1761434561618.3853,
+  "id": "ks77xb66zh6e0hh8k8rgvcpxnh7t4xps",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-1-0",
+  "order": 1,
+  "parts": [
+    {
+      "text": "Who are you?",
+      "type": "text"
+    }
+  ],
+  "role": "user",
+  "status": "success",
+  "stepOrder": 0,
+  "text": "Who are you?"
+}
+ LOG  Message 2 (stringified): {
+  "_creationTime": 1761434561618.3855,
+  "agentName": "chatAgent",
+  "id": "ks771hngkmr7qg0dm7g079y2bs7t48yt",
+  "key": "m57cq5tjbkvdbwbrg5h6pp6as97t4qhr-1-1",
+  "order": 1,
+  "parts": [
+    {
+      "providerMetadata": {
+        "openai": {
+          "responseId": "resp_0991bff97633192e0068fd5bc1c214819ead51d6ee0976aa42",
+          "serviceTier": "default"
+        }
+      },
+      "providerOptions": {
+        "openai": {
+          "itemId": "msg_0991bff97633192e0068fd5bc26ef0819eafc3ca73099f7ed4"
+        }
+      },
+      "state": "done",
+      "text": "I’m your friendly assistant, here to help you with any questions or information you might need! What’s on your mind today?",
+      "type": "text"
+    }
+  ],
+  "role": "assistant",
+  "status": "success",
+  "stepOrder": 1,
+  "text": "I’m your friendly assistant, here to help you with any questions or information you might need! What’s on your mind today?"
+}
+ LOG  ==============================
